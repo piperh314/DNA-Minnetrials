@@ -1,5 +1,5 @@
 {
-  "heading": "Reefscape - 2025 v1",
+  "heading": "Cookie Chaos",
   "logo": "logo.png",
   "pages": [
     {
@@ -10,8 +10,8 @@
           "type": "dropdown",
           "options": [
             "Center",
-            "Proccesor Side",
-            "Barge Side"
+            "Oven Side",
+            "Transfer Side"
           ]
         }
       ]
@@ -29,276 +29,108 @@
           "height": 20
         },
         {
-          "name": "Remove Algae",
+          "name": "Scored Cookies",
           "type": "heading",
           "prefix": "Auto",
           "col": 2
         },
         {
-          "name": "L2.5",
+          "name": "High",
           "type": "spinbox",
           "prefix": "Auto",
           "row": 3,
           "col": 3
         },
         {
-          "name": "L3.5",
+          "name": "Balanced",
           "type": "spinbox",
           "prefix": "Auto",
           "row": 3,
           "col": 5
         },
+                {
+          "name": "Low",
+          "type": "spinbox",
+          "prefix": "Auto",
+          "row": 3,
+          "col": 7
+        },
         {
-          "name": "Scoring Algae",
+          "name": "Pick Up Cookie",
           "type": "heading",
           "col":2
         },
         {
-          "name": "Net",
+          "name": "Ground",
           "type": "spinbox",
           "prefix": "Auto",
           "col": 3,
           "row": 4
         },
         {
-          "name": "Proccesor",
+          "name": "Transfer",
           "type": "spinbox",
           "prefix": "Auto",
-          "col": 5,
+          "col": 7,
           "row" :4
         },
         {
-          "name": "Scoring Coral",
-          "type": "heading",
-          "col": 2
-        },
-        {
-          "name": "Trough Corals",
-          "type": "spinbox",
-          "prefix": "Auto",
+          "name": "A-stop?",
+          "type": "checkbox",
           "row": 5,
           "col": 3
-        },
-        {
-          "name": "L2 Corals",
-          "type": "spinbox",
-          "prefix": "Auto",
-          "row": 5,
-          "col": 5
-        },
-        {
-          "name": "L3 Corals",
-          "type": "spinbox",
-          "prefix": "Auto",
-          "col": 3
-        },
-        {
-          "name": "L4 Corals",
-          "type": "spinbox",
-          "prefix": "Auto",
-          "col": 5,
-          "row": 6
-        },
-        {
-          "name": "Pick-up Locations",
-          "type": "heading",
-          "col": 4
-        },
-        {
-          "name": "Algae",
-          "type": "heading",
-          "col": 2
-        },
-        {
-          "name": "A1",
-          "type": "checkbox",
-          "col": 3,
-          "row": 8
-        },
-        {
-          "name": "A2",
-          "type": "checkbox",
-          "col": 4,
-          "row": 8
-        },
-        {
-          "name": "A3",
-          "type": "checkbox",
-          "col": 6,
-          "row": 8
-        },
-        {
-          "name": "Coral",
-          "type": "heading",
-          "col": 2
-        },
-        {
-          "name": "C1",
-          "type": "checkbox",
-          "col": 3,
-          "row": 9
-        },
-        {
-          "name": "C2",
-          "type": "checkbox",
-          "col": 4,
-          "row": 9
-        },
-        {
-          "name": "C3",
-          "type": "checkbox",
-          "col": 6,
-          "row": 9
-        },
-        {
-          "name": "C Station",
-          "type": "checkbox",
-          "col": 5,
-          "row": 11
         }
       ]
     },
-
 
     {
       "name": "Teleop",
       "widgets": [
         {
-          "name": "Picked Up From",
+          "name": "Picked Up Cookies From",
           "type": "heading",
           "align": "center",
           "col": 3
         },
         {
-          "name": "Algae",
-          "type": "heading",
-          "align": "center",
-          "col": 3,
-          "row":2
-        },
-        {
           "name": "Ground",
-          "type": "spinbox",
+          "type": "checkbox",
           "col": 1,
           "row": 3
         },
         {
-          "name": "Reef L2.5",
-          "type": "spinbox",
+          "name": "Transfer",
+          "type": "checkbox",
           "row": 3,
           "col": 3
         },
-        {
-          "name": "Reef L3.5",
-          "type": "spinbox",
-          "row": 4,
-          "col": 2
-        },
-        {
-          "name": "Coral",
-          "type": "heading",
-          "row": 5,
-          "col": 3,
-          "align": "center"
-        },
-        {
-          "name": "Ground",
-          "type": "spinbox",
-          "col": 1,
-          "row": 6
-        },
-        {
-          "name": "Coral Station",
-          "type": "spinbox",
-          "row": 6,
-          "col": 3
-        },
-        {
-          "name": "Trough",
-          "type": "spinbox",
-          "row": 7,
-          "col":2
-        },
-    
+
         {
           "name": "Scoring",
           "type": "heading",
           "align": "center",
           "col": 3
-    
-        },
-
-        {
-          "name": "Algae",
-          "type": "heading",
-          "row": 9,
-          "col": 1
-
         },
         {
-          "name": "Net",
+          "name": "High",
           "type": "spinbox",
           "col": 2,
           "row": 9
         },
         {
-          "name": "Proccesor",
+          "name": "Low",
           "type": "spinbox",
           "row": 9,
           "col": 4
-
-        },
-
-        {
-          "name": "Coral",
-          "type": "heading",
-          "col": 1,
-          "row": 10
         },
         {
-          "name": "Coral Trough",
+          "name": "Balanced",
           "type": "spinbox",
-          "col": 2,
-          "row": 10
+          "row": 9,
+          "col": 6
         },
         {
-          "name": "Coral L2",
-          "type": "spinbox",
-          "row": 10,
-          "col": 4
-        },
-        {
-          "name": "Coral L3",
-          "type": "spinbox",
-          "col": 2,
-          "row": 11
-
-        },
-        {
-          "name": "Coral L4",
-          "type": "spinbox",
-          "row": 11,
-          "col": 4
-        },
-        {
-          "name":"My nono square",
-          "type": "spacer",
-          "height": 15
-        },
-        {
-          "name": "Assists",
-          "type": "checkbox",
-          "col": 2,
-          "align": "center"
-        },
-        {
-          "name": "Rescore",
-          "type": "spinbox",
-          "col":2,
-          "align": "center"
-        },
-        {
-          "name": "Dropped Corals",
+          "name": "Dropped Cookies",
           "type": "spinbox",
           "col": 2,
           "align": "center"
@@ -352,6 +184,146 @@
         }
       }
       ]
+    },
+    {      "name": "Qualitative Scouting",
+      "widgets": [
+        {
+          "name": "Speed While Moving",
+          "type": "dropdown",
+          "options": [
+            "1 (Slowest)",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6 (Fastest)"
+          ]
+        },
+        {
+          "name": "Expansion Limits",
+          "type": "spinbox",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "name": "Handling",
+          "type": "dropdown",
+          "options": [
+            "1 (Worst)",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6 (Best)"
+          ]
+        },
+        {
+          "name": "Pinning",
+          "type": "spinbox",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "name": "Balance",
+          "type": "dropdown",
+          "options": [
+            "1 (Stable)",
+            "0 (Tipping)",
+            "-1 (Fell over)"
+          ]
+        },
+        {
+          "name": "Illegal Contact",
+          "type": "spinbox",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "name": "Force",
+          "type": "dropdown",
+          "options": [
+            "1 (Lowest)",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6 (Highest)"
+          ]
+        },
+        {
+          "name": "Safe Zone Contact",
+          "type": "spinbox",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "name": "Broken Down",
+          "type": "dropdown",
+          "options": [
+            "1 (Did not break)",
+            "0 (Component break)",
+            "-1 (Dead)"
+          ]
+        },
+        {
+          "type": "spacer",
+          "height": 20
+        },
+        {
+          "name": "Pin Time",
+          "type": "stopwatch"
+        },
+        {
+          "name": "Scoring Patterns",
+          "type": "positions",
+          "file": "field.png",
+          "allowMultiple": true,
+          "colspan": 3
+        },
+        {
+          "name": "Common Scoring Locations",
+          "type": "multicheckbox",
+          "options": [
+            "trough",
+            "L2",
+            "L3",
+            "L4",
+            "Proccesor",
+            "Barge"
+          ]
+        },
+        {
+          "name": "Comments",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "name": "Human Player Judgement",
+      "widgets": [
+        {
+          "name": "How many thrown in the net",
+          "type": "spinbox"
+        },
+        {
+          "name": "How Many thrown to ground",
+          "type": "spinbox"
+        },
+        {
+          "name": "How many throws missed",
+          "type": "spinbox"
+        },
+        {
+          "name": "Get the human player's autograph here!",
+          "type": "heading"
+        },
+        {
+          "name": "Get their autograph here",
+          "type": "label",
+          "file": "demo.png"
+        }
+      ]
     }
   ]
 }
+
