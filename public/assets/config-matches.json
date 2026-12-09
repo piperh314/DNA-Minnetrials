@@ -3,8 +3,27 @@
   "logo": "logo.png",
   "pages": [
     {
-      "name": "Setup",
+      "name": "Pre-Match",
       "widgets": [
+        {
+         "name": "Match Number",
+          "type": "number",
+          "row": 1
+        },
+        {
+         "name": "Team Number",
+          "type": "number",
+          "row": 2
+        },
+        {
+         "name": "Color",
+          "type": "dropdown",
+          "options": [
+            "Red",
+            "Blue"
+          ],
+          "row": 3
+        },
         {
          "name": "Starting Position",
           "type": "dropdown",
@@ -12,7 +31,8 @@
             "Center",
             "Oven Side",
             "Transfer Side"
-          ]
+          ],
+          "row": 4
         }
       ]
     },
@@ -22,7 +42,7 @@
         {
           "name": "Left Starting Zone",
           "type": "checkbox",
-          "col":4
+          "col": 2
         },
         {
           "type": "spacer",
@@ -90,7 +110,7 @@
           "name": "Picked Up Cookies From",
           "type": "heading",
           "align": "center",
-          "col": 3
+          "col": 1
         },
         {
           "name": "Ground",
@@ -102,19 +122,20 @@
           "name": "Transfer",
           "type": "checkbox",
           "row": 3,
-          "col": 3
+          "col": 2
         },
 
         {
           "name": "Scoring",
           "type": "heading",
           "align": "center",
-          "col": 3
+          "col": 1,
+          "row": 5
         },
         {
           "name": "High",
           "type": "spinbox",
-          "col": 2,
+          "col": 1,
           "row": 9
         },
         {
@@ -127,12 +148,13 @@
           "name": "Balanced",
           "type": "spinbox",
           "row": 9,
-          "col": 6
+          "col": 5
         },
         {
           "name": "Dropped Cookies",
           "type": "spinbox",
-          "col": 2,
+          "col": 1,
+          "row": 12,
           "align": "center"
         }
       ]
@@ -141,48 +163,27 @@
       "name": "Endgame",
       "widgets": [
         {
-          "name": "End Location",
-          "type": "radio",
-          "options": [
-            "Deep",
-            "Shallow",
-            "Parked",
-            "None"
-          ],
-          "default": 3
+          "name": "Scored milk",
+          "type": "spinbox",
+          "row": 1,
+          "col": 1
         },
         {
-          "name": "Failed Climb",
-          "type": "checkbox"
+          "name": "Held Milk",
+          "type": "checkbox",
+          "row": 2,
+          "col": 1
         },
         {
-          "name": "Robot Position",
-          "type": "radio",
-          "options": [
-            "1",
-            "2",
-            "3",
-            "None"
-          ],
-          "default": 3
+          "name": "Dropped Milk",
+          "type": "spinbox",
+          "row": 3,
+          "col": 1
         },
-        {
-          "name": "Barge RP",
-          "type": "checkbox"
-        },
-
         {
           "name": "Mechanical Failures",
           "type": "text"
-        },
-        {
-        "name": "Scouter Name",
-          "type": "text",
-          "validation": {
-            "comparison": "greater",
-            "value": 0
         }
-      }
       ]
     },
     {      "name": "Qualitative Scouting",
@@ -200,13 +201,7 @@
           ]
         },
         {
-          "name": "Expansion Limits",
-          "type": "spinbox",
-          "row": 1,
-          "col": 3
-        },
-        {
-          "name": "Handling",
+          "name": "Driver Skill",
           "type": "dropdown",
           "options": [
             "1 (Worst)",
@@ -218,28 +213,22 @@
           ]
         },
         {
-          "name": "Pinning",
-          "type": "spinbox",
-          "row": 2,
-          "col": 3
-        },
-        {
-          "name": "Balance",
+          "name": "Robot Balance",
           "type": "dropdown",
           "options": [
-            "1 (Stable)",
-            "0 (Tipping)",
-            "-1 (Fell over)"
+            "Stable",
+            "Tipping",
+            "Fell Over"
           ]
         },
         {
-          "name": "Illegal Contact",
-          "type": "spinbox",
+          "name": "Penalties",
+          "type": "text",
           "row": 3,
           "col": 3
         },
         {
-          "name": "Force",
+          "name": "Defense Force",
           "type": "dropdown",
           "options": [
             "1 (Lowest)",
@@ -251,27 +240,17 @@
           ]
         },
         {
-          "name": "Safe Zone Contact",
-          "type": "spinbox",
-          "row": 4,
-          "col": 3
-        },
-        {
           "name": "Broken Down",
           "type": "dropdown",
           "options": [
-            "1 (Did not break)",
-            "0 (Component break)",
-            "-1 (Dead)"
+            "Did not break",
+            "Component break",
+            "Died on field"
           ]
         },
         {
           "type": "spacer",
           "height": 20
-        },
-        {
-          "name": "Pin Time",
-          "type": "stopwatch"
         },
         {
           "name": "Scoring Patterns",
@@ -281,47 +260,26 @@
           "colspan": 3
         },
         {
-          "name": "Common Scoring Locations",
+          "name": "Favorite Scoring Locations",
           "type": "multicheckbox",
           "options": [
-            "trough",
-            "L2",
-            "L3",
-            "L4",
-            "Proccesor",
-            "Barge"
-          ]
+            "High",
+            "Balanced",
+            "Low"          ]
         },
         {
-          "name": "Comments",
+          "name": "Comments (Be detailed, be specific!)",
           "type": "textarea"
         }
-      ]
-    },
-    {
-      "name": "Human Player Judgement",
-      "widgets": [
+,
         {
-          "name": "How many thrown in the net",
-          "type": "spinbox"
-        },
-        {
-          "name": "How Many thrown to ground",
-          "type": "spinbox"
-        },
-        {
-          "name": "How many throws missed",
-          "type": "spinbox"
-        },
-        {
-          "name": "Get the human player's autograph here!",
-          "type": "heading"
-        },
-        {
-          "name": "Get their autograph here",
-          "type": "label",
-          "file": "demo.png"
+        "name": "Scouter Name",
+          "type": "text",
+          "validation": {
+            "comparison": "greater",
+            "value": 0
         }
+      }
       ]
     }
   ]
