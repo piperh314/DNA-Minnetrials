@@ -4,7 +4,10 @@
       <button @click="qrContainer?.showModal()">Generate QR Code</button>
     </FormGroup>
     <FormGroup :label-type="LabelType.None" :colspan="2" align="center">
-      <button @click="clearForm">Save and Clear Form</button>
+      <button @click="clearForm">Save and Start New Form</button>
+    </FormGroup>
+    <FormGroup :label-type="LabelType.None" :colspan="2" align="center">
+      <button @click="goHome">Save</button>
     </FormGroup>
     <FormGroup :label-type="LabelType.None">
       <div style="height: 20px;"></div>
@@ -47,7 +50,7 @@ function launchConfetti() {
     particleCount: 100,
     spread: 160,
     gravity: 4,
-    
+
   });
   confetti({
     particleCount: 100,
@@ -75,12 +78,17 @@ const excludeHeaders = $ref(false);
 
 function clearForm() {
   widgets.save();
-  
+
   launchConfetti();
   setTimeout(() => {
     router.go(0); // Reload the page
   }, 1000);
-  
+
+}
+function goHome() {
+  widgets.save();
+
+  launchConfetti();
 }
 
 defineExpose({ title: computed(() => page?.title), setShown: computed(() => page?.setShown) });

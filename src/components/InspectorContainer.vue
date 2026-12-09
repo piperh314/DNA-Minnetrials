@@ -5,7 +5,7 @@
     <template v-else>
       <label for="entry-select">Entry</label>
       <select id="entry-select" v-model.number="selectedIdx">
-        <option v-for="[i, name] of entries.entries()" :key="i" :value="i">{{ name }}</option>
+        <option v-for="(name, i) in entries" :key="i" :value="i">{{ name }}</option>
       </select>
       <button @click="deleteData">Delete</button>
       <button @click="downloadData">Download</button>
@@ -16,12 +16,23 @@
     <span v-if="selectedEntry === undefined">No Data</span>
     <InspectorTable v-else v-model="selectedRecords" :data="selectedEntry" />
   </div>
+  <dialog ref="qrContainer">
+  <div id="qr-dialog-contents">
+    <button id="qr-dialog-close" @click="qrContainer?.close">Close</button>
+    <div>
+      <input type="checkbox" v-model="excludeHeaders" id="exclude-headers" />
+      <label for="exclude-headers">Exclude headers in code</label>
+    </div>
+    <qrcode-vue :value="qrData" level="M" render-as="svg" :size="350" />
+  </div>
+</dialog>
   <a :hidden="true" :download="entries[selectedIdx]" ref="downloadLink"></a>
 </template>
 
 <script setup lang="ts">
 import InspectorTable from "./InspectorTable.vue";
 import { useWidgetsStore } from "@/common/stores";
+
 
 const widgets = useWidgetsStore();
 let selectedIdx = $ref(0); // The index of the entry selected in the combobox
@@ -67,13 +78,45 @@ function clearData() {
   widgets.savedData.clear();
   selectedIdx = 0; // Reset selected index
 }
+/*
+  // sets up qr codes in inspect page
+  import QrcodeVue from "qrcode.vue";
+  import useConfigStore from "@/common/stores";
+
+  const qrContainer = $ref<HTMLDialogElement>();
+  const qrData = $computed(() => scouted-${config.name}.csv`, excludeHeaders);
+  const excludeHeaders = $ref(false);
+  // add to button list
+        <button @click="qrContainer?.showModal()">Generate QR Code</button>
+*/
 </script>
+
+<style lang="postcss">
+#qr-dialog-contents {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+
+  button {
+    align-self: flex-end;
+  }
+
+  label {
+    color: black;
+  }
+}
+</style>
 
 <style>
 .table-container {
   overflow: auto;
 }
+</style>
 
+
+
+<style>
 #controls-container>* {
   margin: 4px;
 }

@@ -1,6 +1,7 @@
 {
   "heading": "Cookie Chaos",
   "logo": "logo.png",
+  "skipTeamSelection": true,
   "pages": [
     {
       "name": "Pre-Match",
@@ -91,14 +92,14 @@
           "name": "Transfer",
           "type": "spinbox",
           "prefix": "Auto",
-          "col": 7,
+          "col": 5,
           "row" :4
         },
         {
           "name": "A-stop?",
           "type": "checkbox",
-          "row": 5,
-          "col": 3
+          "row": 6,
+          "col": 2
         }
       ]
     },
@@ -107,54 +108,56 @@
       "name": "Teleop",
       "widgets": [
         {
-          "name": "Picked Up Cookies From",
+          "name": "Scored Cookies",
           "type": "heading",
-          "align": "center",
-          "col": 1
-        },
-        {
-          "name": "Ground",
-          "type": "checkbox",
-          "col": 1,
+          "prefix": "Teleop",
           "row": 3
-        },
-        {
-          "name": "Transfer",
-          "type": "checkbox",
-          "row": 3,
-          "col": 2
-        },
-
-        {
-          "name": "Scoring",
-          "type": "heading",
-          "align": "center",
-          "col": 1,
-          "row": 5
         },
         {
           "name": "High",
           "type": "spinbox",
-          "col": 1,
-          "row": 9
-        },
-        {
-          "name": "Low",
-          "type": "spinbox",
-          "row": 9,
-          "col": 4
+          "prefix": "Teleop",
+          "row": 3,
+          "col": 2
         },
         {
           "name": "Balanced",
           "type": "spinbox",
-          "row": 9,
-          "col": 5
+          "prefix": "Teleop",
+          "row": 3,
+          "col": 4
         },
+                {
+          "name": "Low",
+          "type": "spinbox",
+          "prefix": "Teleop",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "name": "Pick Up Cookie",
+          "type": "heading"
+        },
+        {
+          "name": "Ground",
+          "type": "checkbox",
+          "prefix": "Teleop",
+          "col": 2,
+          "row": 4
+        },
+        {
+          "name": "Transfer",
+          "type": "checkbox",
+          "prefix": "Teleop",
+          "col": 4,
+          "row" :4
+        },
+
         {
           "name": "Dropped Cookies",
           "type": "spinbox",
-          "col": 1,
-          "row": 12,
+          "col": 0,
+          "row": 9,
           "align": "center"
         }
       ]
@@ -196,8 +199,7 @@
             "2",
             "3",
             "4",
-            "5",
-            "6 (Fastest)"
+            "5 (Fastest)"
           ]
         },
         {
@@ -208,8 +210,7 @@
             "2",
             "3",
             "4",
-            "5",
-            "6 (Best)"
+            "5 (Best)"
           ]
         },
         {
@@ -235,8 +236,7 @@
             "2",
             "3",
             "4",
-            "5",
-            "6 (Highest)"
+            "5 (Highest)"
           ]
         },
         {
@@ -253,13 +253,6 @@
           "height": 20
         },
         {
-          "name": "Scoring Patterns",
-          "type": "positions",
-          "file": "field.png",
-          "allowMultiple": true,
-          "colspan": 3
-        },
-        {
           "name": "Favorite Scoring Locations",
           "type": "multicheckbox",
           "options": [
@@ -270,8 +263,7 @@
         {
           "name": "Comments (Be detailed, be specific!)",
           "type": "textarea"
-        }
-,
+        },
         {
         "name": "Scouter Name",
           "type": "text",

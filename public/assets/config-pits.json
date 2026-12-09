@@ -1,6 +1,6 @@
 
   {
-    "heading": "Reefscape - 2025 (Pit Scouting)",
+    "heading": "Cookie Chaos (Pit Scouting)",
     "logo": "logo.png",
     "skipTeamSelection": true,
     "pages": [
@@ -33,127 +33,61 @@
             "type": "number"
           },
           {
-            "name": "Number of Batteries",
-            "type": "number"
-          },
-          {
             "name": "Weight",
             "type": "number"
           },
           {
-            "name": "Drivetrain",
-            "type": "dropdown",
-            "options": [
-              "West Coast",
-              "Swerve",
-              "Butterfly",
-              "Mecanum",
-              "Other"
-            ]
-          },
-          {
-            "name": "Swerve Motor Type",
-            "type": "dropdown",
-            "options": [
-              "Neo",
-              "Falcon",
-              "Cim",
-              "Kraken"
-            ]
-          },
-          {
-            "name": "Swerve Type",
-            "type": "dropdown",
-            "options": [
-              "No swerve",
-              "Mk 4",
-              "Mk 4i",
-              "Custom"
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Match Play",
-        "widgets": [
-          {
-            "name": "Can Pick Up",
+            "name": "Can Score",
             "type": "multicheckbox",
             "options": [
-              "Ground Coral",
-              "Ground Algae",
-              "Reef 2.5",
-              "Reef 3.5"
-            ]
-          },
-          {
-            "name": "Can Score In",
-            "type": "multicheckbox",
-            "options": [
-              "Trough",
-              "L2",
-              "L3",
-              "L4",
-              "Proccesor",
-              "Net"
-            ]
-          },
-          {
-            "name": "Scoring Methods",
-            "type": "multicheckbox",
-            "options": [
-              "Manual",
-              "Auto"
+              "High",
+              "Low",
+              "Balanced"
             ]
           },
           {
             "name": "Preferred Pickup Location",
-            "type": "dropdown",
+            "type": "multicheckbox",
             "options": [
-              "Ground Coral",
-              "Ground Algae",
-              "Reef 2.5",
-              "Reef 3.5"
+              "Ground",
+              "Transfer"
             ],
             "defaultOption": true
           },
           {
-            "name": "Preferred Scoring Location",
-            "type": "dropdown",
+            "name": "Milk",
+            "type": "multicheckbox",
             "options": [
-              "Trough",
-              "L2",
-              "L3",
-              "L4",
-              "Proccesor",
-              "Net"
+              "Can Score",
+              "Can Hold"
             ],
-            "defaultOption": true
+            "defaultOption": false
           },
           {
-            "name": "Cycle Time Coral -> Reef",
-            "type": "number"
-          },
-          {
-            "name": "Cycle Time Algae -> Proccesor",
-            "type": "number"
-          },
-          {
-            "name": "Cycle Time Algae -> Net",
-            "type": "number"
-          },
-          {
-            "name": "Climb Time",
-            "type": "number"
+            "name": "Starting Location Preference",
+            "type": "multicheckbox",
+            "options": [
+              "Oven Side",
+              "Center",
+              "Transfer Side"
+            ],
+            "defaultOption": false
           },
           {
             "name": "Comments",
             "type": "textarea",
             "colspan": 3
+          },
+          {
+          "name": "Scouter Name",
+          "type": "text",
+          "validation": {
+            "comparison": "greater",
+            "value": 0
+            }
           }
         ]
       }
     ]
   }
-  
-  
+
