@@ -46,13 +46,10 @@
           "col": 2
         },
         {
-          "type": "spacer",
-          "height": 20
-        },
-        {
           "name": "Scored Cookies",
           "type": "heading",
           "prefix": "Auto",
+          "row": 3,
           "col": 2
         },
         {
@@ -99,6 +96,12 @@
           "name": "A-stop?",
           "type": "checkbox",
           "row": 6,
+          "col": 2
+        },
+        {
+          "name": "If A-stop, why?",
+          "type": "text",
+          "row": 7,
           "col": 2
         }
       ]
@@ -156,8 +159,8 @@
         {
           "name": "Dropped Cookies",
           "type": "spinbox",
-          "col": 0,
-          "row": 9,
+          "col": 2,
+          "row": 7,
           "align": "center"
         }
       ]
